@@ -35,26 +35,11 @@ double diffBits(const string& h1, const string& h2) {
 
 
 string hybrid_hash(const string& input, uint32_t rule = 30, size_t steps = 128) {
-    // 1. Convertir le texte en bits
-    vector<int> state = stringToBits(input);
-
-    // 2. Ajuster la taille à 256 bits
-    const size_t HASH_SIZE = 256;
-    if (state.size() < HASH_SIZE)
-        state.resize(HASH_SIZE, 0);
-    else if (state.size() > HASH_SIZE)
-        state.resize(HASH_SIZE);
-
-    // 3. Évolution de l'automate
-    for (size_t i = 0; i < steps; ++i) {
-        state = evolve(state, rule);
-    }
-
-    // 4. Convertir en hexadécimal
-    string ac_hex = bitsToHex(state);
-
+   
+    string ac_hach =ac_hash(input,30,128);
+    
     // 5. Passer le résultat dans fastSHA256 pour obtenir un hash final
-    string final_hash = fastSHA256(ac_hex);
+    string final_hash = fastSHA256(ac_hach);
 
     return final_hash;
 }

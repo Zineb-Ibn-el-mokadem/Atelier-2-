@@ -1,0 +1,68 @@
+rule= 30 msg=  msg0 time= 0.279 ms aval= 33.98% ones= 55.47%
+rule= 30 msg=  msg1 time= 0.258 ms aval= 45.70% ones= 44.14%
+rule= 30 msg=  msg2 time= 0.261 ms aval= 32.42% ones= 48.44%
+rule= 30 msg=  msg3 time= 0.253 ms aval= 25.39% ones= 45.70%
+rule= 30 msg=  msg4 time= 0.260 ms aval= 32.81% ones= 51.56%
+rule= 30 msg=  msg5 time= 0.253 ms aval= 33.59% ones= 50.39%
+rule= 30 msg=  msg6 time= 0.249 ms aval= 40.62% ones= 47.27%
+rule= 30 msg=  msg7 time= 0.247 ms aval= 37.89% ones= 49.22%
+rule= 30 msg=  msg8 time= 0.234 ms aval= 44.53% ones= 50.39%
+rule= 30 msg=  msg9 time= 0.233 ms aval= 40.62% ones= 50.78%
+rule= 90 msg=  msg0 time= 0.236 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg1 time= 0.234 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg2 time= 0.235 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg3 time= 0.234 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg4 time= 0.272 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg5 time= 0.242 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg6 time= 0.244 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg7 time= 0.244 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg8 time= 0.245 ms aval=  0.00% ones=  0.00%
+rule= 90 msg=  msg9 time= 0.242 ms aval=  0.00% ones=  0.00%
+rule=110 msg=  msg0 time= 0.249 ms aval= 24.22% ones= 48.44%
+rule=110 msg=  msg1 time= 0.244 ms aval= 28.91% ones= 46.09%
+rule=110 msg=  msg2 time= 0.253 ms aval= 30.08% ones= 46.48%
+rule=110 msg=  msg3 time= 0.244 ms aval= 22.27% ones= 39.84%
+rule=110 msg=  msg4 time= 0.254 ms aval= 26.56% ones= 43.36%
+rule=110 msg=  msg5 time= 0.243 ms aval= 23.44% ones= 43.75%
+rule=110 msg=  msg6 time= 0.245 ms aval= 28.91% ones= 52.34%
+rule=110 msg=  msg7 time= 0.237 ms aval= 24.22% ones= 48.05%
+rule=110 msg=  msg8 time= 0.239 ms aval= 24.22% ones= 42.19%
+rule=110 msg=  msg9 time= 0.238 ms aval= 23.83% ones= 48.05%
+
+
+========== TABLEAU RÉCAPITULATIF ==========
+Rule  Msg       Hash(preview)                     Time(ms)  Aval(%)     Ones(%)   
+----------------------------------------------------------------------------------
+30    msg0      4BFCF2677B029FE017BBBBCEB7B1D2C7...0.279     33.98       55.47     
+30    msg1      C65EDD7E4C40615740898B2B354D4217...0.258     45.70       44.14     
+30    msg2      4193A8E363A094446852FDD3037B6D1A...0.261     32.42       48.44     
+30    msg3      6BB2F8A3C06EEEBB449D8B437CA921C8...0.253     25.39       45.70     
+30    msg4      23029483EDB3F2F4F2DFB69D0B2CCCDA...0.260     32.81       51.56     
+30    msg5      23029483EDB3F2FEBE20E0BF99272962...0.253     33.59       50.39     
+30    msg6      7C5AC44ECE5E04E401F5EDF8B46A9820...0.249     40.62       47.27     
+30    msg7      F565A065DC7C52918E42F6D71802536B...0.247     37.89       49.22     
+30    msg8      1AB7BACD59E8616EFC33315046C9D45E...0.234     44.53       50.39     
+30    msg9      DF78FE197A467982982D62E070E3DC3F...0.233     40.62       50.78     
+90    msg0      00000000000000000000000000000000...0.236     0.00        0.00      
+90    msg1      00000000000000000000000000000000...0.234     0.00        0.00      
+90    msg2      00000000000000000000000000000000...0.235     0.00        0.00      
+90    msg3      00000000000000000000000000000000...0.234     0.00        0.00      
+90    msg4      00000000000000000000000000000000...0.272     0.00        0.00      
+90    msg5      00000000000000000000000000000000...0.242     0.00        0.00      
+90    msg6      00000000000000000000000000000000...0.244     0.00        0.00      
+90    msg7      00000000000000000000000000000000...0.244     0.00        0.00      
+90    msg8      00000000000000000000000000000000...0.245     0.00        0.00      
+90    msg9      00000000000000000000000000000000...0.242     0.00        0.00      
+110   msg0      63BF1C8C005F137C41BE9CDF00000000...0.249     24.22       48.44     
+110   msg1      0B269982FE26F89A6F8E000000000000...0.244     28.91       46.09     
+110   msg2      BE26F89976389BE38137C70000000000...0.253     30.08       46.48     
+110   msg3      BE731F5F5F137D000000000000000000...0.244     22.27       39.84     
+110   msg4      9BEE1FF89E011E4DF100000000000000...0.254     26.56       43.36     
+110   msg5      9BEE137E621BE26F8E00000000000000...0.243     23.44       43.75     
+110   msg6      E26F89BE26FB5F137C7589BE26F89800...0.245     28.91       52.34     
+110   msg7      6FF137C1DCDF78E3437C4D0000000000...0.237     24.22       48.05     
+110   msg8      26F8837C4DF106FF137D000000000000...0.239     24.22       42.19     
+110   msg9      26EFC4DF137C4DF137C4000000000000...0.238     23.83       48.05     
+----------------------------------------------------------------------------------
+
+Fichiers écrits : results.csv , results.md

@@ -174,7 +174,6 @@ int main() {
     cout << string(82, '-') << "\n";
 
     cout << "\nFichiers écrits : results.csv , results.md\n";
-    cout << "Tu peux insérer results.md directement dans ton rapport (tableau Markdown).\n";
-
+   
     return 0;
 }
